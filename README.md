@@ -75,6 +75,17 @@ Frozen Coding Matrix / Manual, Corpus A/B, predictions и manuscript не пер
 - `SC-D-xxx`;
 - `EAG-D-xxx`.
 
+
+
+### Диссертационная исследовательская программа
+
+Внутри School Canon выделен координационный контур `research/dissertation/`.
+
+- [`DISSERTATION_ARCHITECTURE.md`](research/dissertation/DISSERTATION_ARCHITECTURE.md) — научный замысел, предварительный аппарат, исследовательские вопросы, программа публикаций и эмпирическая стратегия.
+- `SC-D-034` в `DECISIONS.md` — решение о размещении и границах этого контура.
+
+Папка не является отдельным методологическим ядром и не дублирует исследовательские материалы EAG. Статья №1 и её frozen-инструменты остаются в [EconomyAssetsGoods](https://github.com/dimasez/EconomyAssetsGoods). Действующая нумерация публикаций EAG сохраняется: статья №2 — «От блага к активу»; общая методологическая публикация пока остаётся ненумерованным кандидатом.
+
 ## Архитектура проекта
 
 ```text
@@ -224,7 +235,7 @@ BMC — концептуальная схема аспектов бизнеса.
 
 ## Управление School Canon
 
-- [`PROJECT_MAP.md`](PROJECT_MAP.md) — актуальная архитектурная карта, сейчас **v0.5**.
+- [`PROJECT_MAP.md`](PROJECT_MAP.md) — актуальная архитектурная карта, сейчас **v0.6**.
 - [`ROADMAP.md`](ROADMAP.md) — процесс развития, сейчас **v0.4**.
 - [`DECISIONS.md`](DECISIONS.md) — журнал принятых решений.
 - [`OPEN_QUESTIONS.md`](OPEN_QUESTIONS.md) — unresolved-вопросы, сейчас **v0.2**.
